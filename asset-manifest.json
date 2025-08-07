@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/daybook-app/static/css/main.18a2a368.css",
+    "main.js": "/daybook-app/static/js/main.41bf45e0.js",
+    "static/js/453.a9176031.chunk.js": "/daybook-app/static/js/453.a9176031.chunk.js",
+    "index.html": "/daybook-app/index.html",
+    "main.18a2a368.css.map": "/daybook-app/static/css/main.18a2a368.css.map",
+    "main.41bf45e0.js.map": "/daybook-app/static/js/main.41bf45e0.js.map",
+    "453.a9176031.chunk.js.map": "/daybook-app/static/js/453.a9176031.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18a2a368.css",
+    "static/js/main.41bf45e0.js"
+  ]
+}
